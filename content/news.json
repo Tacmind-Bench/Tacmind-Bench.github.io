@@ -1,7 +1,12 @@
 [
   {
+    "id": "tacmind-bench-2026-11-24",
+    "date": "2026-11-24",
+    "title": "Fixed bugs in data collection, training, and evaluation, and addressed object interpenetration and other simulation issues in some tasks."
+  },
+  {
     "id": "tacmind-bench-open-source",
     "date": "2026-10-30",
-    "title": "We will gradually open-source TacMind-Bench, a large-scale benchmark for tactile manipulation."
+    "title": "Announced plans to open-source TacMind-Bench in stages."
   }
 ]
