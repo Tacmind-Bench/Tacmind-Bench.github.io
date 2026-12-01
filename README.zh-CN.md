@@ -2,12 +2,25 @@
 
 [English](README.md)
 
-**TacMind: Benchmarking and Modeling Tactile Interaction States for Robotic Manipulation** 的项目主页。
+**TacMind: Benchmarking and Modeling Tactile Interaction for Robotic Manipulation** 的项目主页。
 
 - 网页：https://tacmind-bench.github.io/
 - GitHub 组织：https://github.com/Tacmind-Bench
 
-Benchmark 代码将逐步开源。
+[Benchmark 代码和使用指南](https://github.com/Tacmind-Bench/TacMind)
+
+<a id="news"></a>
+## 📢 项目动态
+
+- **2026-12-01** · 论文和榜单成绩已更新。[arXiv v2](https://arxiv.org/abs/2611.00455v2) · [🏆 完整榜单](https://tacmind-bench.github.io/#leaderboard)
+- **2026-11-24** · 修复了数据采集、训练和评估流程中的缺陷，以及部分任务中物体穿模等仿真问题。
+- **2026-10-30** · 宣布将分阶段开源 TacMind-Bench。
+
+<a id="todo"></a>
+## 📋 TODO
+
+- 扩展对更多触觉传感器的支持。
+- 增加以触觉交互为核心的任务。
 
 ## 本地预览
 

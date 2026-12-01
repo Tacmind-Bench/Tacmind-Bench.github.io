@@ -1,5 +1,20 @@
 [
   {
+    "id": "tacmind-paper-2026-12-01",
+    "date": "2026-12-01",
+    "title": "Updated the paper and leaderboard scores.",
+    "links": [
+      {
+        "label": "arXiv v2",
+        "href": "https://arxiv.org/abs/2611.00455v2"
+      },
+      {
+        "label": "🏆 Full leaderboard",
+        "href": "#leaderboard"
+      }
+    ]
+  },
+  {
     "id": "tacmind-bench-2026-11-24",
     "date": "2026-11-24",
     "title": "Fixed bugs in data collection, training, and evaluation, and addressed object interpenetration and other simulation issues in some tasks."

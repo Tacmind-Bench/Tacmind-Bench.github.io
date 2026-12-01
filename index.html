@@ -5,17 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="67WZ5YgDFh81TfvsbutUArLvLmjtQ2MKx9jYLynfd5Y">
   <meta name="theme-color" content="#f6f9fb">
-  <meta name="description" content="TacMind: Benchmarking and Modeling Tactile Interaction States for Robotic Manipulation. Explore 128 tasks, GSmini and Daimon demonstrations, and benchmark results.">
-  <meta property="og:title" content="TacMind: Benchmarking and Modeling Tactile Interaction States for Robotic Manipulation">
-  <meta property="og:description" content="Benchmarking and modeling tactile interaction states for robotic manipulation. Explore tasks, sensor demonstrations, and benchmark results.">
+  <meta name="description" content="TacMind: Benchmarking and Modeling Tactile Interaction for Robotic Manipulation. Explore 128 tasks, GSmini and Daimon demonstrations, and benchmark results.">
+  <meta property="og:title" content="TacMind: Benchmarking and Modeling Tactile Interaction for Robotic Manipulation">
+  <meta property="og:description" content="Benchmarking and modeling tactile interaction for robotic manipulation. Explore tasks, sensor demonstrations, and benchmark results.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TacMind">
   <meta property="og:url" content="https://tacmind-bench.github.io/">
   <link rel="canonical" href="https://tacmind-bench.github.io/">
-  <title>TacMind: Benchmarking and Modeling Tactile Interaction States for Robotic Manipulation</title>
+  <title>TacMind: Benchmarking and Modeling Tactile Interaction for Robotic Manipulation</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261103-highlights">
-  <script src="app.js?v=20261103-paper" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261201">
+  <script src="app.js?v=20261201" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,7 +41,7 @@
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
       <a class="brand" href="#" aria-label="TacMind home"><span class="brand-icon"><svg><use href="#i-touch"/></svg></span>TacMind<span class="brand-period">.</span></a>
-      <div class="nav-links" id="nav-links"><a href="#demo">Demo</a><a href="#highlights">Highlights</a><a href="#tasks">Tasks</a><a href="#perturbations">Perturbations</a><a href="#leaderboard">Leaderboard</a><a href="#news">News<span class="nav-dot"></span></a><a href="#citation">Citation</a></div>
+      <div class="nav-links" id="nav-links"><a href="#news">News</a><a href="#todo">TODO</a><a href="#demo">Demo</a><a href="#highlights">Highlights</a><a href="#tasks">Tasks</a><a href="#perturbations">Perturbations</a><a href="#leaderboard">Leaderboard</a><a href="#citation">Citation</a></div>
       <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
     </nav>
   </header>
@@ -50,7 +50,7 @@
       <div class="hero-aura" aria-hidden="true"></div>
       <div class="container hero-copy">
         <p class="eyebrow"><span class="status-dot"></span> THE TACMIND BENCHMARK</p>
-        <h1 id="hero-title"><span class="gradient-text">TacMind:</span> Benchmarking and Modeling Tactile Interaction States for Robotic Manipulation</h1>
+        <h1 id="hero-title"><span class="gradient-text">TacMind:</span> Benchmarking and Modeling Tactile Interaction for Robotic Manipulation</h1>
         <div class="paper-authors" aria-label="Authors">
           <span>Jiaxin Shi<sup>1,4</sup></span><span>Zibin Wu<sup>2,4</sup></span><span>Yichi Zhang<sup>3,4</sup></span><span>Jianghua Duan<sup>4</sup></span><span>Siyu Zhu<sup>5</sup></span><span>Weihao Yuan<sup>4,6</sup></span>
         </div>
@@ -66,8 +66,22 @@
           <a class="resource-link" href="https://arxiv.org/pdf/2611.00455" target="_blank" rel="noopener noreferrer"><img src="assets/icons/paper.svg" width="20" height="20" alt="">Paper</a><a class="resource-link" href="https://arxiv.org/abs/2611.00455" target="_blank" rel="noopener noreferrer"><img src="assets/icons/arxiv.svg" width="20" height="20" alt="">arXiv</a><a class="resource-link" href="https://modelscope.cn/datasets/shijiaxin/TacMind-Bench" target="_blank" rel="noopener noreferrer"><img src="assets/icons/modelscope.svg" width="20" height="20" alt="">ModelScope</a><a class="resource-link" href="https://huggingface.co/datasets/JiaxinShi/TacMind-Bench" target="_blank" rel="noopener noreferrer"><img src="assets/icons/huggingface.svg" width="20" height="20" alt="">Hugging Face</a><a class="resource-link" href="https://github.com/Tacmind-Bench/TacMind" target="_blank" rel="noopener noreferrer"><img src="assets/icons/github.svg" width="20" height="20" alt="">GitHub</a>
         </div>
       </div>
+      <div class="project-updates container">
+        <section class="news-section" id="news" aria-labelledby="news-title">
+          <h2 id="news-title"><span class="section-icon" aria-hidden="true">📢</span> News</h2>
+          <ul id="news-list" class="news-list"><li class="news-empty">Loading updates…</li></ul>
+          <noscript><a href="content/news.json">Read project updates.</a></noscript>
+        </section>
+        <section class="todo-section" id="todo" aria-labelledby="todo-title">
+          <h2 id="todo-title"><span class="section-icon" aria-hidden="true">📋</span> TODO</h2>
+          <ul class="todo-list">
+            <li>Support a wider range of tactile sensors.</li>
+            <li>Design more tasks centered on tactile interaction.</li>
+          </ul>
+        </section>
+      </div>
       <div class="hero-stage container" id="demo">
-        <div class="stage-topline"><span><span class="status-dot"></span> A CLOSER LOOK AT CONTACT</span><span>ONE EPISODE. EIGHT VIEWS.</span></div>
+        <div class="stage-topline"><span><span class="section-icon" aria-hidden="true">🎬</span> A CLOSER LOOK AT CONTACT</span><span>ONE EPISODE. EIGHT VIEWS.</span></div>
         <div class="hero-video-labels" aria-hidden="true"><span>External camera</span><span>Wrist camera</span><span>Touch <em>Left / Right</em></span></div>
         <div class="hero-video-frame">
           <video class="recording-video" src="assets/videos/hero.mp4" controls muted loop playsinline preload="metadata" data-lazy data-autoplay="true" aria-label="Synchronized whiteboard wiping: external and wrist cameras, left and right tactile RGB, markers, and deformation">Your browser does not support embedded video. <a href="assets/videos/hero.mp4">Download the demonstration.</a></video>
@@ -87,7 +101,7 @@
 
 
     <section class="highlights-section container" id="highlights" aria-labelledby="highlights-title">
-      <h2 id="highlights-title">Highlights</h2>
+      <h2 id="highlights-title"><span class="section-icon" aria-hidden="true">🔥</span> Highlights</h2>
       <div class="highlights-grid">
         <article class="highlight-card">
           <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" class="highlight-icon" aria-hidden="true">
@@ -121,7 +135,7 @@
 
     <section class="section tasks-section" id="tasks" aria-labelledby="tasks-title">
       <div class="container">
-        <div class="section-heading heading-with-aside reveal"><div><h2 id="tasks-title">Robotic manipulation tasks</h2></div><p class="section-aside"><span data-total-inline>128</span> tasks across insertion, recognition, dynamic interaction, and more. Standard tasks include GSmini and Daimon sensor recordings.</p></div>
+        <div class="section-heading heading-with-aside reveal"><div><h2 id="tasks-title"><span class="section-icon" aria-hidden="true">🦾</span> Robotic manipulation tasks</h2></div><p class="section-aside"><span data-total-inline>128</span> tasks across insertion, recognition, dynamic interaction, and more. Standard tasks include GSmini and Daimon sensor recordings.</p></div>
         <div class="suite-tabs" role="group" aria-label="Filter tasks by suite"><button class="suite-tab active" data-suite="precision" aria-pressed="true">Precision <span data-count="precision">6</span></button><button class="suite-tab" data-suite="recog" aria-pressed="false">Recog <span data-count="recog">11</span></button><button class="suite-tab" data-suite="dynamic" aria-pressed="false">Dynamic <span data-count="dynamic">11</span></button><button class="suite-tab" data-suite="extra" aria-pressed="false">Extra <span data-count="extra">100</span></button><button class="suite-tab" data-suite="all" aria-pressed="false">All tasks <span data-count="all">128</span></button></div>
         <div class="suite-spotlight" id="suite-spotlight"><div class="spotlight-copy"><span class="suite-kicker" id="suite-kicker">01 / PRECISION</span><h3 id="suite-title">Precision insertion</h3><p id="suite-description">Insert tubes, keys, connectors, gears, power plugs, and bulbs into their target fixtures.</p><div class="suite-tags" id="suite-tags"><span>Fine manipulation</span><span>Contact-rich insertion</span></div></div><figure class="spotlight-visual"><div id="suite-viewer" class="demo-viewer"></div><figcaption id="suite-caption">PRECISION 04 <span>Power plug insertion</span></figcaption></figure></div>
         <div class="catalog-toolbar"><div class="catalog-summary"><p id="results-count" role="status" aria-live="polite">Loading task catalog…</p><div id="catalog-sensors" class="sensor-switcher" role="group" aria-label="Task preview sensor" hidden><span>Sensor</span><button type="button" data-sensor="gsmini" aria-pressed="true">GSmini</button><button type="button" data-sensor="daimon" aria-pressed="false">Daimon</button></div></div><label class="search-field"><svg><use href="#i-search"/></svg><input type="search" id="task-search" placeholder="Search tasks or instructions" aria-label="Search tasks or instructions" autocomplete="off"><kbd>/</kbd></label></div>
@@ -136,7 +150,7 @@
 
     <section class="perturbations-section" id="perturbations" aria-labelledby="perturbations-title">
       <div class="container">
-        <div class="perturbations-heading"><div><p class="eyebrow">EVALUATION CONDITIONS</p><h2 id="perturbations-title">Evaluation perturbations</h2></div><p>Evaluate trained policies under changes in lighting, camera viewpoint, and object scale.</p></div>
+        <div class="perturbations-heading"><div><p class="eyebrow">EVALUATION CONDITIONS</p><h2 id="perturbations-title"><span class="section-icon" aria-hidden="true">🧪</span> Evaluation perturbations</h2></div><p>Evaluate trained policies under changes in lighting, camera viewpoint, and object scale.</p></div>
         <div class="perturbation-categories" role="group" aria-label="Perturbation category"><button type="button" data-perturbation-category="lighting" aria-pressed="true">Lighting <span>4</span></button><button type="button" data-perturbation-category="camera" aria-pressed="false">Camera <span>6</span></button><button type="button" data-perturbation-category="scale" aria-pressed="false">Object scale <span>2</span></button></div>
         <div class="perturbation-presets" id="perturbation-presets" role="group" aria-label="Lighting presets"></div>
         <div class="perturbation-caption" aria-live="polite"><div><h3 id="perturbation-title">Warm lighting</h3><p id="perturbation-description">2700 K lighting preset.</p></div><p class="comparison-hint"><span aria-hidden="true">↔</span> Drag a divider to compare all three scenes.</p></div>
@@ -148,35 +162,26 @@
 
     <section class="leaderboard-section" id="leaderboard" aria-labelledby="leaderboard-title">
       <div class="container">
-        <div class="leaderboard-heading"><div><p class="eyebrow">TACMIND-BENCH · GELSIGHT MINI</p><h2 id="leaderboard-title">Leaderboard</h2><p class="leaderboard-description">Performance across precision, recognition, and dynamic manipulation.</p></div><span class="sensor-badge">GSmini</span></div>
+        <div class="leaderboard-heading"><div><p class="eyebrow">TACMIND-BENCH · GELSIGHT MINI</p><h2 id="leaderboard-title"><span class="section-icon" aria-hidden="true">🏆</span> Leaderboard</h2><p class="leaderboard-description">Performance across precision, recognition, and dynamic manipulation.</p></div><span class="sensor-badge">GSmini</span></div>
         <div class="leaderboard-toolbar"><p id="leaderboard-order" role="status" aria-live="polite">Ranked by average OOD · Higher is better</p><div class="leaderboard-sort" role="group" aria-label="Rank leaderboard by"><span>Rank by</span><button type="button" data-ranking="ood" aria-pressed="true">Avg OOD</button><button type="button" data-ranking="ind" aria-pressed="false">Avg InD</button></div></div>
         <div class="leaderboard-table-wrap" role="region" aria-label="Full benchmark results; scroll horizontally to see all metrics" tabindex="0">
           <table class="leaderboard-table" aria-describedby="leaderboard-notes">
-            <caption>Performance on TacMind-Bench (GelSight Mini)</caption>
+            <caption>Success rates (%) on TacMind-Bench Standard (GelSight Mini)</caption>
             <colgroup><col></colgroup><colgroup span="4"></colgroup><colgroup span="4"></colgroup><colgroup span="4"></colgroup><colgroup span="2"></colgroup>
-            <thead><tr><th scope="col" rowspan="2">Model</th><th scope="colgroup" colspan="4">Precise</th><th scope="colgroup" colspan="4">Recognition</th><th scope="colgroup" colspan="4">Dynamic</th><th scope="colgroup" colspan="2" class="average-group">Avg</th></tr><tr><th scope="col">InD</th><th scope="col">Light</th><th scope="col">Cam</th><th scope="col">Size</th><th scope="col">InD</th><th scope="col">Light</th><th scope="col">Cam</th><th scope="col">Size</th><th scope="col">InD</th><th scope="col">Light</th><th scope="col">Cam</th><th scope="col">Size</th><th scope="col" data-average="ind">InD</th><th scope="col" data-average="ood" aria-sort="descending">OOD ↓</th></tr></thead>
+            <thead><tr><th scope="col" rowspan="2">Model</th><th scope="colgroup" colspan="4">Precision</th><th scope="colgroup" colspan="4">Recognition</th><th scope="colgroup" colspan="4">Dynamic</th><th scope="colgroup" colspan="2" class="average-group">Avg</th></tr><tr><th scope="col">InD</th><th scope="col">Light</th><th scope="col">Cam</th><th scope="col">Size</th><th scope="col">InD</th><th scope="col">Light</th><th scope="col">Cam</th><th scope="col">Size</th><th scope="col">InD</th><th scope="col">Light</th><th scope="col">Cam</th><th scope="col">Size</th><th scope="col" data-average="ind">InD</th><th scope="col" data-average="ood" aria-sort="descending">OOD ↓</th></tr></thead>
             <tbody id="leaderboard-body"><tr><td colspan="15">Loading benchmark results…</td></tr></tbody>
           </table>
         </div>
-        <p class="leaderboard-notes" id="leaderboard-notes"><span><strong>InD</strong> In-distribution</span><span><strong>OOD</strong> Out-of-distribution</span><span><strong>Light / Cam / Size</strong> Lighting, camera, and object-size perturbations</span></p>
-        <p class="leaderboard-training-note">ACT+Tactile and DP use single-task training: a separate policy is trained for each task.</p>
-        <p class="leaderboard-source">Results from the table. Bold values mark the best score in each column. <span class="table-scroll-hint">Scroll horizontally to explore all metrics.</span></p>
+        <p class="leaderboard-notes" id="leaderboard-notes"><span><strong>InD</strong> In-domain</span><span><strong>OOD</strong> Out-of-domain</span><span><strong>Light / Cam / Size</strong> Lighting, camera, and object-size perturbations</span></p>
+        <p class="leaderboard-source">Success rates (%). Bold marks the best score in each column. <a href="https://arxiv.org/html/2611.00455v2#S4.T2">arXiv v2, Table 2</a>. <span class="table-scroll-hint">Scroll horizontally to explore all metrics.</span></p>
         <noscript><p><a href="content/leaderboard.json">Read benchmark results.</a></p></noscript>
       </div>
     </section>
 
-    <section class="todo-section container" id="todo" aria-labelledby="todo-title">
-      <h2 id="todo-title">TODO</h2>
-      <div class="todo-content"><p>We will continue developing TacMind-Bench:</p><ul><li>Support a wider range of tactile sensors.</li><li>Design more tasks centered on tactile interaction.</li></ul></div>
-    </section>
-
-    <section class="news-section container" id="news" aria-labelledby="news-title"><div class="news-heading"><h2 id="news-title">News<span class="status-dot"></span></h2><p>Updates from TacMind.</p></div><ul id="news-list" class="news-list"><li>Loading updates…</li></ul><noscript><a href="content/news.json">Read project updates.</a></noscript></section>
-
-
     <section class="citation-section container" id="citation" aria-labelledby="citation-title">
-      <div class="citation-heading"><h2 id="citation-title">Citation</h2><p>If you use TacMind in your research, please cite our paper.</p></div>
+      <div class="citation-heading"><h2 id="citation-title"><span class="section-icon" aria-hidden="true">📚</span> Citation</h2><p>If you use TacMind in your research, please cite our paper.</p></div>
       <pre class="citation-code"><code>@misc{shi2026tacmindbenchmarkingmodelingtactile,
-      title={TacMind: Benchmarking and Modeling Tactile Interaction States for Robotic Manipulation},
+      title={TacMind: Benchmarking and Modeling Tactile Interaction for Robotic Manipulation},
       author={Jiaxin Shi and Zibin Wu and Yichi Zhang and Jianghua Duan and Siyu Zhu and Weihao Yuan},
       year={2026},
       eprint={2611.00455},

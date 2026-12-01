@@ -290,7 +290,7 @@ async function loadCatalog() {
 
 async function loadNews() {
   try {
-    const news = (await loadJSON('content/news.json')).filter(item => !item.draft).sort((a,b) => b.date.localeCompare(a.date));
+    const news = (await loadJSON('content/news.json?v=20261201')).filter(item => !item.draft).sort((a,b) => b.date.localeCompare(a.date));
     $('#news-list').replaceChildren();
     if (!news.length) { $('#news-list').innerHTML = '<li class="news-empty">Project updates will appear here.</li>'; return; }
     const formatDate = value => new Intl.DateTimeFormat('en',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(value + 'T00:00:00Z'));
@@ -298,6 +298,13 @@ async function loadNews() {
       const row = document.createElement('li');
       row.className = 'news-item';
       row.innerHTML = `<time class="news-date" datetime="${escapeHTML(item.date)}">${formatDate(item.date)}</time><p>${escapeHTML(item.title)}</p>`;
+      const summary = row.querySelector('p');
+      for (const { label, href } of item.links ?? []) {
+        const link = document.createElement('a');
+        link.href = href;
+        link.textContent = label;
+        summary.append(' · ', link);
+      }
       $('#news-list').append(row);
     }
   } catch(error) {
@@ -348,12 +355,12 @@ async function loadResources() {
 
 async function loadLeaderboard() {
   try {
-    const rows = await loadJSON('content/leaderboard.json?v=20261031');
+    const rows = await loadJSON('content/leaderboard.json?v=20261201');
     if (!rows.length || rows.some(row => !row.model || row.scores.length !== 14 || row.scores.some(score => typeof score !== 'number' || !Number.isFinite(score)))) throw new Error('Invalid leaderboard data');
     const best = Array.from({length:14}, (_, index) => Math.max(...rows.map(row => row.scores[index])));
     const render = ranking => {
       const column = ranking === 'ind' ? 12 : 13;
-      $('#leaderboard-body').innerHTML = [...rows].sort((a,b) => b.scores[column] - a.scores[column]).map(row => `<tr${row.model === 'TacMind-0' ? ' class="our-model"' : ''}><th scope="row">${escapeHTML(row.model)}${row.single_task ? '<span class="training-tag">Single-task</span>' : ''}</th>${row.scores.map((score,index) => `<td${index === column ? ' class="ranked-metric"' : ''}>${score === best[index] ? `<strong>${score.toFixed(1)}</strong>` : score.toFixed(1)}</td>`).join('')}</tr>`).join('');
+      $('#leaderboard-body').innerHTML = [...rows].sort((a,b) => b.scores[column] - a.scores[column]).map(row => `<tr${row.model === 'TacMind-0' ? ' class="our-model"' : ''}><th scope="row">${escapeHTML(row.model)}</th>${row.scores.map((score,index) => `<td${index === column ? ' class="ranked-metric"' : ''}>${score === best[index] ? `<strong>${score.toFixed(1)}</strong>` : score.toFixed(1)}</td>`).join('')}</tr>`).join('');
       $$('[data-ranking]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.ranking === ranking)));
       $$('[data-average]').forEach(header => {
         const selected = header.dataset.average === ranking;

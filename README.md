@@ -2,12 +2,25 @@
 
 [简体中文](README.zh-CN.md)
 
-Project page for **TacMind: Benchmarking and Modeling Tactile Interaction States for Robotic Manipulation**.
+Project page for **TacMind: Benchmarking and Modeling Tactile Interaction for Robotic Manipulation**.
 
 - Website: https://tacmind-bench.github.io/
 - GitHub organization: https://github.com/Tacmind-Bench
 
-The benchmark code will be released progressively.
+[Benchmark code and usage](https://github.com/Tacmind-Bench/TacMind)
+
+<a id="news"></a>
+## 📢 News
+
+- **2026-12-01** · Updated the paper and leaderboard scores. [arXiv v2](https://arxiv.org/abs/2611.00455v2) · [🏆 Full leaderboard](https://tacmind-bench.github.io/#leaderboard)
+- **2026-11-24** · Fixed bugs in data collection, training, and evaluation, and addressed object interpenetration and other simulation issues in some tasks.
+- **2026-10-30** · Announced plans to open-source TacMind-Bench in stages.
+
+<a id="todo"></a>
+## 📋 TODO
+
+- Extend support to additional tactile sensors.
+- Add more tasks centered on tactile interaction.
 
 ## Preview
 
